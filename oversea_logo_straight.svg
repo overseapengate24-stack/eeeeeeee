@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define the OS monogram -->
+  <defs>
+    <style>
+      .logo-text { font-family: 'Garamond', serif; font-weight: 300; }
+    </style>
+  </defs>
+
+  <!-- OS Monogram - Straightened -->
+  <g id="monogram">
+    <!-- O -->
+    <circle cx="100" cy="140" r="65" fill="none" stroke="#8B8B6B" stroke-width="20"/>
+
+    <!-- S -->
+    <path d="M 180 100 Q 210 100 210 130 Q 210 150 190 160 Q 210 170 210 190 Q 210 220 180 220 Q 150 220 150 200"
+          fill="none" stroke="#8B8B6B" stroke-width="20" stroke-linecap="round"/>
+
+    <!-- Decorative flourish top right -->
+    <path d="M 240 80 Q 250 90 245 110"
+          fill="none" stroke="#B8B89B" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Decorative flourish bottom left -->
+    <path d="M 60 220 Q 50 235 65 245"
+          fill="none" stroke="#B8B89B" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- OVERSEA Text -->
+  <text x="200" y="330" font-size="48" font-family="Garamond, serif" font-weight="300"
+        text-anchor="middle" fill="#8B8B6B" letter-spacing="8">
+    OVERSEA
+  </text>
+
+  <!-- pengate Text -->
+  <text x="200" y="380" font-size="28" font-family="Garamond, serif" font-weight="300"
+        text-anchor="middle" fill="#8B8B6B" letter-spacing="4">
+    pengate
+  </text>
+</svg>
